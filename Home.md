@@ -1,1 +1,1 @@
-Welcome to the EnvironmentSetup wiki!
+https://github.com/sbdaingade/EnvironmentSetup/blob/master/Simulator%20Screen%20Shot%20-%20iPhone%2012%20mini%20-%202021-11-12%20at%2013.14.37.png
